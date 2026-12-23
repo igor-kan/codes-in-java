@@ -1,0 +1,10 @@
+package com.igorkan.modules.lcs_diff_java_d1223;
+
+public final class Invariants {
+    private Invariants() {}
+    public static void ensure(boolean cond, String msg) {
+        if (!cond) {
+            throw new Errors.ModuleException(Errors.ErrorCode.INVARIANT_VIOLATION, msg);
+        }
+    }
+}
